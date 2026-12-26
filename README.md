@@ -7,7 +7,7 @@ This notebook was created using **Model Chief**'s YouTube video [**I Reverse Eng
 ## Credits
 
 ### Colab Notebook & Setup
-- **Maintainer:** Ismail Ouadia — Colab packaging, testing, debugging, and repository setup *(Python code & notebook drafted with Gemini)*
+- **Maintainer:** Ismail Ouadia — Colab packaging, testing, debugging, and repository setup *(Python code & notebook)*
 
 ### Original Workflow & Tutorial
 - **Creator:** Model Chief
