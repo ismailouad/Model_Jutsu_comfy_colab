@@ -5,12 +5,17 @@ A **Run-all-safe** Google Colab notebook for running **ComfyUI-ModelJutsu** (a f
 This notebook was created using **Model Chief**'s YouTube video [**I Reverse Engineered Higgsfield and Made It Free**](http://www.youtube.com/watch?v=h_RLxkYgDEY), along with his custom nodes and workflow.
 
 ## Credits
+
+### Colab Notebook & Setup
+- **Maintainer:** Ismail Ouadia — Colab packaging, testing, debugging, and repository setup *(Python code & notebook drafted with Gemini)*
+
+### Original Workflow & Tutorial
 - **Creator:** Model Chief
 - **Original Video:** [I Reverse Engineered Higgsfield and Made It Free](http://www.youtube.com/watch?v=h_RLxkYgDEY)
 - **Workflow & Resources:** [modelchief.com/resources/comfyui-character-swap/](https://modelchief.com/resources/comfyui-character-swap/)
 - **Custom Nodes:** [ModelChief/ComfyUI-ModelJutsu](https://github.com/ModelChief/ComfyUI-ModelJutsu)
 
-All credit for the character swap workflow, custom nodes, and video tutorial goes to **Model Chief** and the respective open-weight model authors.
+All credit for the character swap workflow, custom nodes, and video tutorial goes to **Model Chief** and the respective open-weight model authors (`Comfy-Org`, `lightx2v`, `akatz-ai`).
 
 ## What the Workflow Does
 - Swaps up to 4 people in a video at once (face, hair, clothes, and hand skin tone)
